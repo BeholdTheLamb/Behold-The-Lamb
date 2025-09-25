@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Behold✝The Lamb | NailsByTheClarkes</title>
+  <style>
+    :root {
+      --beige: #f5f0e6;
+      --yellow: #f4c95d;
+      --brown: #6b4f3b;
+      --green: #a3b18a;
+      --white: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, var(--yellow), var(--beige));
+      color: #000000;
+    }
+
+    h1, h2, h3 {
+      font-weight: bold;
+      text-shadow: 1px 1px 2px rgba(150, 120, 90, 0.6);
+    }
+
+    header {
+      background-color: var(--brown);
+      padding: 1rem 0;
+      text-align: center;
+      color: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: var(--white);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--yellow);
+    }
+
+    .hero {
+      background: url('your-hero-image.jpg') center/cover no-repeat;
+      color: var(--white);
+      text-align: center;
+      padding: 6rem 1rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      text-shadow: 2px 2px 4px rgba(100, 80, 60, 0.7);
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+      font-style: italic;
+      font-weight: bold;
+      text-shadow: 1px 1px 2px rgba(150, 120, 90, 0.6);
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: var(--green);
+    }
+
+    .about p, .mission {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-card {
+      background-color: var(--white);
+      border-left: 6px solid var(--yellow);
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .image-row {
+      display: flex;
+      justify-content: space-between;
+      margin: 2rem 0;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .image-row img {
+      width: 30%;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .contact-form {
+      background-color: var(--white);
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin: 0.5rem 0;
+      border: 1px solid var(--green);
+      border-radius: 5px;
+    }
+
+    .contact-form button {
+      background-color: var(--green);
+      color: var(--white);
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .contact-form button:hover {
+      background-color: var(--brown);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: var(--brown);
+      color: var(--white);
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      nav {
+        display: flex;
+        flex-direction: column;
+      }
+      .image-row img {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Behold✝ The Lamb</h1>
+    <p>NailsByTheClarkes</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="about">
+      <p><strong>Vision:</strong> Seeing the ransomed of the Lord Jesus Christ return. “The remnant reaching the ransomed.”</p>
+      <p><strong>Mission:</strong> Sharing the gospel of Christ to unbelievers, convicting prodigals back to the Lord Jesus Christ and empowering followers of Christ. 🙏🏼🧎🏼</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+
+    <div class="image-row">
+      <img src="image 1.JPG" alt="Nail Design 1">
+      <img src="image 2.JPG" alt="Nail Design 2">
+      <img src="image 3.JPG" alt="Nail Design 3">
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Manicure</h3>
+        <ul>
+          <li>Short plain nails - R120</li>
+          <li>Short nails with design - R150</li>
+          <li>Long plain nails - R140</li>
+          <li>Long nails with design - R170</li>
+          <li>Short Ombre nails - R160</li>
+          <li>Short Ombre nails with design - R190</li>
+          <li>Long Ombre nails - R180</li>
+          <li>Long Ombre nails with design - R210</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <h3>Pedicure</h3>
+        <ul>
+          <li>Plain - R70</li>
+          <li>Pedicure with design - R100</li>
+          <li>Buff and shine - R40</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="image-row">
+      <img src="image 4.JPG" alt="Nail Design 4">
+      <img src="image 5.JPG" alt="Nail Design 5">
+      <img src="image 6.JPG" alt="Nail Design 6">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">📞 Kayise: 075-214-8970 | 📞 Chris: 061-493-0539</p>
+    <div class="contact-form">
+      <form action="https://formspree.io/f/mpwywyww" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="_replyto" placeholder="Your Email" required />
+        <input type="text" name="contact" placeholder="Your Contact Number" required />
+        <textarea name="message" rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2023 Behold✝The Lamb | NailsByTheClarkes || ''For in him we live and move and have our being''- Acts 17:28 </p>
+  </footer>
+
+</body>
+</html>
